@@ -5,7 +5,7 @@ const relatedProjectGrids = document.querySelectorAll("[data-project-grid]");
 const projects = [
   {
     id: "kessler",
-    title: "Disney Imaginations Finalist: Kessler Project",
+    title: "Disney Imagineering Finalist: Kessler Project",
     type: "Art direction, design, 3D modeling, illustration",
     image: "assets/kessler/tickets.webp",
     href: "projects/kessler/",
